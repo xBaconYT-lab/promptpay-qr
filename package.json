@@ -1,0 +1,12 @@
+{
+  "name": "promptpay-qr",
+  "version": "1.0.0",
+  "description": "Thai PromptPay QR payloads (credit transfer and bill payment) with CRC-16, a decoder and tests. No dependencies.",
+  "type": "module",
+  "main": "src/promptpay.mjs",
+  "bin": { "promptpay-qr": "src/cli.mjs" },
+  "scripts": { "test": "node --test" },
+  "engines": { "node": ">=18" },
+  "keywords": ["promptpay", "qr", "emvco", "thailand", "payments"],
+  "license": "MIT"
+}
