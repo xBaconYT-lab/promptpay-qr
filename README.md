@@ -70,7 +70,7 @@ npm test
 
 ## Status and limits
 
-Payloads from this exact code have not been scanned with a real banking app yet. The structure and checksum are covered by tests, but a real payment depends on the bank's own validation. Scan a generated QR with a banking app and send a small test payment before relying on it. Optional fields such as tag 62 (additional data) and merchant name are not generated.
+A credit-transfer payload from this code (a K PLUS e-wallet, 1.00 THB) was scanned with a Thai banking app in December 2026: it showed the right name and amount. The structure and checksum are covered by tests, but a real payment depends on the bank's own validation. Scan a generated QR with a banking app and send a small test payment before relying on it. Optional fields such as tag 62 (additional data) and merchant name are not generated.
 
 ## Files
 
